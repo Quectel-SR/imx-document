@@ -19,7 +19,7 @@ bitbake qct-image-base
 ## Flashing
 
 Connect the board to the host PC via USB. 
-Set the TE-A DIP switch to `0100` to enter download mode.
+Set the TE-A DIP switch to `1000` to enter download mode.
 
 In the image directory, open a command prompt and run:
 
@@ -28,4 +28,4 @@ cd images/imx93-srg093x
 uuu.exe uuu.auto
 ```
 
-After flashing is complete, set the TE-A DIP switch to 1000 to enter normal boot mode.
+After flashing is complete, set the TE-A DIP switch to `0100` to enter normal boot mode.
