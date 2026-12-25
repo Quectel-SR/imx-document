@@ -4,16 +4,16 @@ The front and rear views of the SRG093X development board are shown below. For p
 
 **Front View**
 
-<img width="1706" height="1280" alt="开发板正" src="https://github.com/user-attachments/assets/5bcd4934-588b-4007-aa96-35184913cb7d" />
+<img width="597" height="448" alt="开发板正" src="https://github.com/user-attachments/assets/5bcd4934-588b-4007-aa96-35184913cb7d" />
 
 
 **Rear View**
 
-<img width="1706" height="1280" alt="开发板反" src="https://github.com/user-attachments/assets/fa48e25d-1fac-4d5b-82ae-df7f77640c04" />
+<img width="597" height="448" alt="开发板反" src="https://github.com/user-attachments/assets/fa48e25d-1fac-4d5b-82ae-df7f77640c04" />
 
 
 This document describes the host environment, required dependencies, and the
-`repo` tool setup needed before building the Quectel iMX 93 (NXP i.MX 93) Linux
+`repo` tool setup needed before building the Quectel i.MX 93 (NXP i.MX 93) Linux
 image with the Yocto / BitBake workflow.
 
 In the command examples below, `#` is a prompt marker, not part of the command. Do not enter it in either a Linux terminal or Windows Command Prompt.
@@ -35,9 +35,9 @@ Install the essential build tools, development libraries, and Python dependencie
 ```bash
 # sudo apt-get update
 # sudo apt-get install -y gawk wget git diffstat unzip texinfo gcc build-essential \
-chrpath socat cpio python3 python3-pip python3-pexpect xz-utils debianutils \
-iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev xterm \
-locales curl file zstd
+     chrpath socat cpio python3 python3-pip python3-pexpect xz-utils debianutils \
+     iputils-ping python3-git python3-jinja2 libegl1-mesa libsdl1.2-dev xterm \
+     locales curl file zstd
 ```
 
 ### 1.3 Environment Configuration
@@ -57,9 +57,10 @@ Before initializing the repository, make sure the `repo` tool is properly instal
 Install `repo` via the package manager, or download the script directly:
 
 ```bash
-# Option A: Install via apt (Ubuntu/Debian)
+Option A: Install via apt (Ubuntu/Debian)
 # sudo apt-get install repo
-# Option B: Manual installation
+
+Option B: Manual installation
 # mkdir -p ~/.bin
 # curl https://storage.googleapis.com/git-repo-downloads/repo > ~/.bin/repo
 # chmod a+x ~/.bin/repo
@@ -120,7 +121,8 @@ Run the following commands to initialize the repository and synchronize the sour
 Connect the board to the host PC via the flashing USB port shown below.
 The serial port is used for console access, not for flashing.
 Connect a 5 V power supply to the board's power connector.
-<img width="1280" height="1706" alt="烧录线示意" src="https://github.com/user-attachments/assets/e8eba7e5-5265-4143-85ae-791db7ad721f" />
+
+<img width="597" height="448" alt="烧录线示意" src="https://github.com/user-attachments/assets/e8eba7e5-5265-4143-85ae-791db7ad721f" />
 
 
 ### 4.2 Set the Boot Mode
