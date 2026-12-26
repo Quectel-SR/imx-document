@@ -2,6 +2,8 @@
 
 The front and rear views of the SRG093X development board are shown below. For purchasing information, see [QuecMall product page 1](https://www.quecmall.com/goods-detail/2c90800ca29d804001a2a292553400af) and [QuecMall product page 2](https://www.quecmall.com/goods-detail/2c90800ba29d806c01a2a2901e4a009e).
 
+If you are unable to purchase the evaluation board (EVB) or development board through these links, contact Quectel sales or a Field Application Engineer (FAE) directly.
+
 **Front View**
 
 <img width="597" height="448" alt="开发板正" src="https://github.com/user-attachments/assets/5bcd4934-588b-4007-aa96-35184913cb7d" />
