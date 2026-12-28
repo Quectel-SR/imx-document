@@ -174,7 +174,7 @@ If required files cannot be downloaded during the build, contact a Quectel FAE t
 
 An example firmware package from an automated build is shown below. File names vary by image and module. The system image built in section 3 starts with `qct-image-base`.
 
-<img width="741" height="189" alt="Example firmware package" src="https://github.com/user-attachments/assets/c22ff435-4f54-4e19-9306-c7832ad19a45" />
+<img width="741" height="189" alt="固件" src="https://github.com/user-attachments/assets/c1c45084-a2ef-497d-9221-fb7cc7199b84" />
 
 ### 4.2 Set the Download Mode
 
@@ -190,7 +190,7 @@ An example firmware package from an automated build is shown below. File names v
 
 In the photo below, the power connector is at the upper right. On the left side, the upper USB cable connects to the serial port, and the lower USB cable connects to the flashing port.
 
-<img width="597" height="448" alt="Board connections for flashing" src="https://github.com/user-attachments/assets/e8eba7e5-5265-4143-85ae-791db7ad721f" />
+<img width="597" height="448" alt="接口示例_EN" src="https://github.com/user-attachments/assets/32b78af5-537b-4da1-96e5-75d15c12781b" />
 
 ### 4.4 Flash the Image
 
@@ -241,6 +241,7 @@ When one board is flashed successfully, the tool displays `Success 1`, `Failure 
 6. Turn the board off and on again to view the complete boot log.
 7. At the login prompt, enter `root`. No password is required. The Linux shell prompt indicates that the board is ready for use.
 
-   <img width="1098" height="431" alt="Login over the serial console" src="https://github.com/user-attachments/assets/b87f21bf-41af-4101-bdf1-eed9d7977af0" />
+ <img width="2001" height="786" alt="串口进入示例_EN" src="https://github.com/user-attachments/assets/26e07102-6f9c-4b75-bef4-f5bab1f8e379" />
+
 
 > **Note:** This image has debugging features enabled and allows `root` login without a password. Use it only for development and evaluation, not for production.
