@@ -143,7 +143,6 @@ sources/meta-quectel-imx91/scripts/build.sh srg091xw -j 8
 MACHINE=imx91-srg091x DISTRO=fsl-imx-xwayland \
      source sources/meta-quectel-imx91/scripts/qct-setup-release.sh -b build_srg091x
 bitbake qct-image-base
-bitbake swupdate-image
 ```
 
 如需单独重新编译 SWUpdate 镜像，请执行：
