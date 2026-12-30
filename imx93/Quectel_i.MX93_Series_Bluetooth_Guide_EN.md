@@ -111,12 +111,6 @@ wpctl set-default <id>
 | Device is not found in the scan | Antenna connection, and whether the other device is advertising or discoverable |
 | Audio device connects but there is no sound | Default output in `wpctl status`, and the volume of both devices |
 
-## Reference
-
-This document is based on the following Quectel documents. The commands and file names have been adapted to the public [Quectel-SR](https://github.com/Quectel-SR) source code.
-
-- [Linux Bluetooth User Guide (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X%26SRG093X%E7%B3%BB%E5%88%97_Linux_%E8%93%9D%E7%89%99%E7%94%A8%E6%88%B7%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 For technical support, contact your Quectel FAE or email support@quectel.com.

@@ -119,12 +119,6 @@ ahab_close
 - [NXP AHAB 介绍](https://github.com/nxp-imx/uboot-imx/blob/lf-6.6.52-2.2.1/doc/imx/ahab/introduction_ahab.txt)
 - [NXP i.MX 8ULP 与 i.MX 9x Secure Boot 指南](https://github.com/nxp-imx/uboot-imx/blob/lf-6.6.52-2.2.1/doc/imx/ahab/guides/mx8ulp_9x_secure_boot.txt)
 
-## 参考资料
-
-本文根据以下 Quectel 文档整理，命令和文件名已按 [Quectel-SR](https://github.com/Quectel-SR) 公开源码调整。
-
-- [Linux Secure Boot 应用指导](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X%26SRG093X%E7%B3%BB%E5%88%97_Linux_Secure_Boot_%E5%BA%94%E7%94%A8%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 如需技术支持，请联系您的 Quectel FAE，或发送邮件至 support@quectel.com。

@@ -154,12 +154,6 @@ For example, HX8399 has `htotal` = 1080 + 60 + 12 + 70 = 1222 and `vtotal` = 192
 | Image flickers or is shifted | Timing values, pixel clock, and video PLL clock |
 | `modetest` shows no connected panel | `fdtfile` value in U-Boot, panel driver, and `status` in the device tree |
 
-## Reference
-
-This document is based on the following Quectel documents. The commands and file names have been adapted to the public [Quectel-SR](https://github.com/Quectel-SR) source code.
-
-- [Linux Display Driver Development Guide (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X%26SRG093X%E7%B3%BB%E5%88%97_Linux_%E6%98%BE%E7%A4%BA%E9%A9%B1%E5%8A%A8_%E5%BC%80%E5%8F%91%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 For technical support, contact your Quectel FAE or email support@quectel.com.

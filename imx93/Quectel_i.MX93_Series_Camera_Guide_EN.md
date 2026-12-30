@@ -88,12 +88,6 @@ A V4L2 driver for the sensor or for another ISP is required. In the device tree,
 
 For camera module selection, contact a Quectel FAE.
 
-## Reference
-
-This document is based on the following Quectel documents. The commands and file names have been adapted to the public [Quectel-SR](https://github.com/Quectel-SR) source code.
-
-- [Linux Camera Development Guide (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG093X%E7%B3%BB%E5%88%97_Linux_%E6%91%84%E5%83%8F%E5%A4%B4%E5%BC%80%E5%8F%91%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 For technical support, contact your Quectel FAE or email support@quectel.com.

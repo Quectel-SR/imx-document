@@ -164,12 +164,6 @@ This document lists the multiplexed functions of the SRG093X and SRG093XW pins. 
 | 54 | SAI_TXD | √ | – | I, PD | sai1.TX_DATA[0] | uart2.RTS_B | spi1.SCK | uart1.DTR_B | can1.TX | gpio1.IO[13]<br>ccmsrcgpcmix.BOOT_MODE[3] | – | – |
 | 53 | SAI_RXD | – | – | I, PD | sai1.RX_DATA[0] | sai1.MCLK | spi1.SOUT | uart2.DSR_B | mqs1.RIGHT | gpio1.IO[14] | – | – |
 
-## Reference
-
-This document is based on the following Quectel documents. The commands and file names have been adapted to the public [Quectel-SR](https://github.com/Quectel-SR) source code.
-
-- [SRG093X Series GPIO Configuration V1.0](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/reference/Quectel_SRG093X_Series_GPIO_Configuration_V1.0.xlsx) [XLSX]
-
 ---
 
 For technical support, contact your Quectel FAE or email support@quectel.com.

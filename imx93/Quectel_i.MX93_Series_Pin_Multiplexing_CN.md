@@ -164,12 +164,6 @@
 | 54 | SAI_TXD | √ | – | I, PD | sai1.TX_DATA[0] | uart2.RTS_B | spi1.SCK | uart1.DTR_B | can1.TX | gpio1.IO[13]<br>ccmsrcgpcmix.BOOT_MODE[3] | – | – |
 | 53 | SAI_RXD | – | – | I, PD | sai1.RX_DATA[0] | sai1.MCLK | spi1.SOUT | uart2.DSR_B | mqs1.RIGHT | gpio1.IO[14] | – | – |
 
-## 参考资料
-
-本文根据以下 Quectel 文档整理，命令和文件名已按 [Quectel-SR](https://github.com/Quectel-SR) 公开源码调整。
-
-- [SRG093X 系列 GPIO 配置表 V1.0](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/reference/Quectel_SRG093X_Series_GPIO_Configuration_V1.0.xlsx) [XLSX]
-
 ---
 
 如需技术支持，请联系您的 Quectel FAE，或发送邮件至 support@quectel.com。

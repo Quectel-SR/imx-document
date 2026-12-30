@@ -144,13 +144,6 @@ J1806 provides four serial ports on the PC. All of them use 115200 baud, 8 data 
 | USB-Enhanced-SERIAL-C | Cellular module, AT commands |
 | USB-Enhanced-SERIAL-D | Not used |
 
-## Reference
-
-This document is based on the following Quectel documents. The commands and file names have been adapted to the public [Quectel-SR](https://github.com/Quectel-SR) source code.
-
-- [SRG093X Series Product Specification (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG093X%E7%B3%BB%E5%88%97_%E7%9F%AD%E8%B7%9D%E7%A6%BB%E6%A8%A1%E5%9D%97%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) [PDF]
-- [SR-IMXM EVB User Guide (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SR-IMXM_EVB_%E7%94%A8%E6%88%B7%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 For technical support, contact your Quectel FAE or email support@quectel.com.

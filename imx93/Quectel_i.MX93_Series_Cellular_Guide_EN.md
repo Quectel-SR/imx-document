@@ -159,15 +159,6 @@ If the Quectel driver `qmi_wwan_q` is used, it must be placed before `qmi_wwan` 
 
 When reporting a problem, provide the `quectel-CM -v` log and the results of `AT+CPIN?`, `AT+CSQ`, `AT+COPS?`, and `AT+CEREG?`. Remove phone numbers and SIM card numbers first.
 
-## Reference
-
-This document is based on the following Quectel documents. The commands and file names have been adapted to the public [Quectel-SR](https://github.com/Quectel-SR) source code.
-
-- [Linux Cellular Module Access Guide (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X%26SRG093X%E7%B3%BB%E5%88%97_Linux_%E8%9C%82%E7%AA%9D%E6%A8%A1%E5%9D%97%E6%8E%A5%E5%85%A5_%E7%94%A8%E6%88%B7%E6%8C%87%E5%AF%BC.pdf) [PDF]
-- [QConnectManager Linux User Guide (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/reference/Quectel_QConnectManager_Linux_%E7%94%A8%E6%88%B7%E6%8C%87%E5%AF%BC_V1.0.pdf) [PDF]
-- [UMTS/LTE/5G Linux USB Driver User Guide (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/reference/Quectel_UMTS_LTE_5G_Linux_USB_Driver_%E7%94%A8%E6%88%B7%E6%8C%87%E5%AF%BC_V1.2.pdf) [PDF]
-- [EC2x&EG2x&EG9x&EM05 AT Commands Manual (English)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/reference/Quectel_EC2x%26EG2x%26EG9x%26EM05_Series_AT_Commands_Manual_V2.2.pdf) [PDF]
-
 ---
 
 For technical support, contact your Quectel FAE or email support@quectel.com.

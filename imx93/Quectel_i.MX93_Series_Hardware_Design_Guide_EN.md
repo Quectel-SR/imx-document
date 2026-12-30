@@ -1,6 +1,6 @@
 # Quectel SRG093X and SRG093XW Hardware Design Guide
 
-This document summarizes the main rules for designing a carrier board for SRG093X and SRG093XW. For the full pin list, reference circuits, footprint, and packaging drawings, refer to the hardware design manual linked at the end.
+This document summarizes the main rules for designing a carrier board for SRG093X and SRG093XW. For the full pin list, reference circuits, footprint, and packaging drawings, contact your Quectel FAE to obtain the hardware design manual.
 
 ## 1. Power Supply
 
@@ -139,12 +139,6 @@ Exceeding the absolute maximum ratings may permanently damage the module.
 | Clearance to other components | At least 3 mm |
 
 Baking is required if the storage conditions or floor life are exceeded, if the sealed bag leaks, or before rework. Do not clean the module with ultrasonic equipment, because this may damage the crystals.
-
-## Reference
-
-This document is based on the following Quectel documents. The commands and file names have been adapted to the public [Quectel-SR](https://github.com/Quectel-SR) source code.
-
-- [SRG093X Series Hardware Design Manual (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG093X%E7%B3%BB%E5%88%97_%E7%A1%AC%E4%BB%B6%E8%AE%BE%E8%AE%A1%E6%89%8B%E5%86%8C.pdf) [PDF]
 
 ---
 

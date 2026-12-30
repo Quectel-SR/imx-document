@@ -148,12 +148,6 @@ Connect a phone or PC to the access point, then use `ping 192.168.11.1` to check
 | Client connects but gets no IP address | Address of `uap0`, and whether `dnsmasq` is running |
 | Low signal or throughput | Antenna connection, channel interference, and distance |
 
-## Reference
-
-This document is based on the following Quectel documents. The commands and file names have been adapted to the public [Quectel-SR](https://github.com/Quectel-SR) source code.
-
-- [Linux Wi-Fi Function Verification Guide (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X-W%26SRG093X-W_Linux_Wi-Fi_%E5%8A%9F%E8%83%BD%E9%AA%8C%E8%AF%81%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 For technical support, contact your Quectel FAE or email support@quectel.com.

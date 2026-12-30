@@ -170,12 +170,6 @@ hwclock -w
 
 `hwclock -r` reads the RTC, and `hwclock -w` writes the system time to the RTC. If there is more than one RTC, select the device with `-f /dev/rtc0` or `-f /dev/rtc1`.
 
-## Reference
-
-This document is based on the following Quectel documents. The commands and file names have been adapted to the public [Quectel-SR](https://github.com/Quectel-SR) source code.
-
-- [Linux Peripheral User Guide (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X%26SRG093X%E7%B3%BB%E5%88%97_Linux_%E5%A4%96%E8%AE%BE%E7%94%A8%E6%88%B7%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 For technical support, contact your Quectel FAE or email support@quectel.com.

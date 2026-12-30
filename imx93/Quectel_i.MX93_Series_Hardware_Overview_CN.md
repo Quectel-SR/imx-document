@@ -144,13 +144,6 @@ J1806 在 PC 上枚举出四个串口，参数均为 115200 波特率、8 位数
 | USB-Enhanced-SERIAL-C | 蜂窝模组，AT 命令 |
 | USB-Enhanced-SERIAL-D | 未使用 |
 
-## 参考资料
-
-本文根据以下 Quectel 文档整理，命令和文件名已按 [Quectel-SR](https://github.com/Quectel-SR) 公开源码调整。
-
-- [SRG093X 系列产品规格书](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG093X%E7%B3%BB%E5%88%97_%E7%9F%AD%E8%B7%9D%E7%A6%BB%E6%A8%A1%E5%9D%97%E4%BA%A7%E5%93%81%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf) [PDF]
-- [SR-IMXM EVB 用户指导](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SR-IMXM_EVB_%E7%94%A8%E6%88%B7%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 如需技术支持，请联系您的 Quectel FAE，或发送邮件至 support@quectel.com。

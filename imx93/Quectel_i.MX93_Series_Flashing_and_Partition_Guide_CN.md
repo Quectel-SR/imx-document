@@ -101,13 +101,6 @@ WKS_FILE = "my-imx93-bootpart.wks.in"
 
 调整分区大小后，需重新编译并烧录完整镜像。烧录会清除原有数据。
 
-## 参考资料
-
-本文根据以下 Quectel 文档整理，命令和文件名已按 [Quectel-SR](https://github.com/Quectel-SR) 公开源码调整。
-
-- [编译与烧录指导](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X%26SRG093X%E7%B3%BB%E5%88%97_%E7%BC%96%E8%AF%91%26%E7%83%A7%E5%BD%95%E6%8C%87%E5%AF%BC.pdf) [PDF]
-- [Linux 分区调整指导](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X%26SRG093X%E7%B3%BB%E5%88%97_Linux_%E5%88%86%E5%8C%BA%E8%B0%83%E6%95%B4%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 如需技术支持，请联系您的 Quectel FAE，或发送邮件至 support@quectel.com。

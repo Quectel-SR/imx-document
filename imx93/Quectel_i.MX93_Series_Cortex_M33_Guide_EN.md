@@ -86,7 +86,7 @@ echo stop > /sys/class/remoteproc/remoteproc0/state
 ## 4. Develop with FreeRTOS
 
 1. Open the [MCUXpresso SDK Builder](https://mcuxpresso.nxp.com/select) and search for `imx93`. Select the `MCIMX93-EVK` board or the `MIMX9332xxxxM` processor.
-2. Select Linux as the host and Arm GCC as the toolchain. Add the middleware that you need, such as FreeRTOS and Multicore, then build and download the SDK. The source document uses SDK 25.09.00.
+2. Select Linux as the host and Arm GCC as the toolchain. Add the middleware that you need, such as FreeRTOS and Multicore, then build and download the SDK. This guide is based on SDK 25.09.00.
 3. Build an example, for instance the RPMsg echo demo:
 
 ```bash
@@ -153,12 +153,6 @@ dcache flush
 icache flush
 go 0x80000000
 ```
-
-## Reference
-
-This document is based on the following Quectel documents. The commands and file names have been adapted to the public [Quectel-SR](https://github.com/Quectel-SR) source code.
-
-- [M33 Development Guide (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG093X%E7%B3%BB%E5%88%97_M33_%E5%BC%80%E5%8F%91%E6%8C%87%E5%AF%BC.pdf) [PDF]
 
 ---
 

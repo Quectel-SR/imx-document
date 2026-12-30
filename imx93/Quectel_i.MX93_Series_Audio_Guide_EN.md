@@ -88,12 +88,6 @@ After startup, `arecord -l` should list `micfil-audio`. To return to the default
 | Recording is silent | Input path and microphone gain in `alsamixer` |
 | Device is busy | Whether PipeWire or another program is using the sound card |
 
-## Reference
-
-This document is based on the following Quectel documents. The commands and file names have been adapted to the public [Quectel-SR](https://github.com/Quectel-SR) source code.
-
-- [Linux Audio Function Test Guide (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X%26SRG093X%E7%B3%BB%E5%88%97_Linux_%E9%9F%B3%E9%A2%91%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 For technical support, contact your Quectel FAE or email support@quectel.com.

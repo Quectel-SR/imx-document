@@ -1,6 +1,6 @@
 # Quectel SRG093X 和 SRG093XW 硬件设计指南
 
-本文汇总 SRG093X 和 SRG093XW 底板设计的主要规则。完整引脚表、参考电路、封装和包装图纸，请参考文末的硬件设计手册。
+本文汇总 SRG093X 和 SRG093XW 底板设计的主要规则。完整引脚表、参考电路、封装和包装图纸，请联系 Quectel FAE 获取硬件设计手册。
 
 ## 1. 供电
 
@@ -139,12 +139,6 @@
 | 与其他器件的间距 | 不小于 3 mm |
 
 超出存储条件或车间寿命、真空包装漏气，或返修之前，需要先烘烤。请勿对模组进行超声波清洗，否则可能损坏内部晶体。
-
-## 参考资料
-
-本文根据以下 Quectel 文档整理，命令和文件名已按 [Quectel-SR](https://github.com/Quectel-SR) 公开源码调整。
-
-- [SRG093X 系列硬件设计手册](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG093X%E7%B3%BB%E5%88%97_%E7%A1%AC%E4%BB%B6%E8%AE%BE%E8%AE%A1%E6%89%8B%E5%86%8C.pdf) [PDF]
 
 ---
 

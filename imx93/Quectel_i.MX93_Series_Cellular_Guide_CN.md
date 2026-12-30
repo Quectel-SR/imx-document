@@ -159,15 +159,6 @@ CONFIG_USB_NET_CDCETHER=m
 
 反馈问题时，请提供 `quectel-CM -v` 日志，以及 `AT+CPIN?`、`AT+CSQ`、`AT+COPS?` 和 `AT+CEREG?` 的返回结果，并先删除其中的电话号码和 SIM 卡号。
 
-## 参考资料
-
-本文根据以下 Quectel 文档整理，命令和文件名已按 [Quectel-SR](https://github.com/Quectel-SR) 公开源码调整。
-
-- [Linux 蜂窝模组接入用户指导](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X%26SRG093X%E7%B3%BB%E5%88%97_Linux_%E8%9C%82%E7%AA%9D%E6%A8%A1%E5%9D%97%E6%8E%A5%E5%85%A5_%E7%94%A8%E6%88%B7%E6%8C%87%E5%AF%BC.pdf) [PDF]
-- [QConnectManager Linux 用户指导](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/reference/Quectel_QConnectManager_Linux_%E7%94%A8%E6%88%B7%E6%8C%87%E5%AF%BC_V1.0.pdf) [PDF]
-- [UMTS/LTE/5G Linux USB 驱动用户指导](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/reference/Quectel_UMTS_LTE_5G_Linux_USB_Driver_%E7%94%A8%E6%88%B7%E6%8C%87%E5%AF%BC_V1.2.pdf) [PDF]
-- [EC2x&EG2x&EG9x&EM05 AT 命令手册（英文）](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/reference/Quectel_EC2x%26EG2x%26EG9x%26EM05_Series_AT_Commands_Manual_V2.2.pdf) [PDF]
-
 ---
 
 如需技术支持，请联系您的 Quectel FAE，或发送邮件至 support@quectel.com。

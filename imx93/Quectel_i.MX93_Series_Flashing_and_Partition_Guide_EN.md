@@ -101,13 +101,6 @@ WKS_FILE = "my-imx93-bootpart.wks.in"
 
 Rebuild and flash the complete image after changing a partition size. Flashing erases the existing data.
 
-## Reference
-
-This document is based on the following Quectel documents. The commands and file names have been adapted to the public [Quectel-SR](https://github.com/Quectel-SR) source code.
-
-- [Build and Flashing Guide (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X%26SRG093X%E7%B3%BB%E5%88%97_%E7%BC%96%E8%AF%91%26%E7%83%A7%E5%BD%95%E6%8C%87%E5%AF%BC.pdf) [PDF]
-- [Linux Partition Adjustment Guide (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X%26SRG093X%E7%B3%BB%E5%88%97_Linux_%E5%88%86%E5%8C%BA%E8%B0%83%E6%95%B4%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 For technical support, contact your Quectel FAE or email support@quectel.com.

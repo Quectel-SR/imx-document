@@ -88,12 +88,6 @@ AP1302 需要与传感器匹配的固件。镜像中已包含 AR0144 的固件�
 
 如需摄像头模组选型支持，请联系 Quectel FAE。
 
-## 参考资料
-
-本文根据以下 Quectel 文档整理，命令和文件名已按 [Quectel-SR](https://github.com/Quectel-SR) 公开源码调整。
-
-- [Linux 摄像头开发指导](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG093X%E7%B3%BB%E5%88%97_Linux_%E6%91%84%E5%83%8F%E5%A4%B4%E5%BC%80%E5%8F%91%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 如需技术支持，请联系您的 Quectel FAE，或发送邮件至 support@quectel.com。

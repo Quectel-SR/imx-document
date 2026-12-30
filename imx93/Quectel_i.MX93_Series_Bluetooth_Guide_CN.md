@@ -111,12 +111,6 @@ wpctl set-default <id>
 | 扫描不到设备 | 天线连接，以及对端设备是否正在广播或可被发现 |
 | 音频设备已连接但没有声音 | `wpctl status` 中的默认输出，以及两端设备的音量 |
 
-## 参考资料
-
-本文根据以下 Quectel 文档整理，命令和文件名已按 [Quectel-SR](https://github.com/Quectel-SR) 公开源码调整。
-
-- [Linux 蓝牙用户指导](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X%26SRG093X%E7%B3%BB%E5%88%97_Linux_%E8%93%9D%E7%89%99%E7%94%A8%E6%88%B7%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 如需技术支持，请联系您的 Quectel FAE，或发送邮件至 support@quectel.com。

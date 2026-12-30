@@ -119,12 +119,6 @@ Restart the module and run `ahab_status` again. The lifecycle should be `OEM Clo
 - [NXP AHAB introduction](https://github.com/nxp-imx/uboot-imx/blob/lf-6.6.52-2.2.1/doc/imx/ahab/introduction_ahab.txt)
 - [NXP Secure Boot guide for i.MX 8ULP and i.MX 9x](https://github.com/nxp-imx/uboot-imx/blob/lf-6.6.52-2.2.1/doc/imx/ahab/guides/mx8ulp_9x_secure_boot.txt)
 
-## Reference
-
-This document is based on the following Quectel documents. The commands and file names have been adapted to the public [Quectel-SR](https://github.com/Quectel-SR) source code.
-
-- [Linux Secure Boot Application Guide (Chinese)](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X%26SRG093X%E7%B3%BB%E5%88%97_Linux_Secure_Boot_%E5%BA%94%E7%94%A8%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 For technical support, contact your Quectel FAE or email support@quectel.com.

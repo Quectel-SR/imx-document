@@ -148,12 +148,6 @@ dnsmasq -C /etc/dnsmasq.conf
 | 客户端已连接但没有 IP 地址 | `uap0` 的地址，以及 `dnsmasq` 是否正在运行 |
 | 信号弱或吞吐量低 | 天线连接、信道干扰和距离 |
 
-## 参考资料
-
-本文根据以下 Quectel 文档整理，命令和文件名已按 [Quectel-SR](https://github.com/Quectel-SR) 公开源码调整。
-
-- [Linux Wi-Fi 功能验证指导](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X-W%26SRG093X-W_Linux_Wi-Fi_%E5%8A%9F%E8%83%BD%E9%AA%8C%E8%AF%81%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 如需技术支持，请联系您的 Quectel FAE，或发送邮件至 support@quectel.com。

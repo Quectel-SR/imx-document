@@ -88,12 +88,6 @@ run bootcmd
 | 录音无声 | `alsamixer` 中的输入通路和麦克风增益 |
 | 提示设备忙 | PipeWire 或其他程序是否正在使用声卡 |
 
-## 参考资料
-
-本文根据以下 Quectel 文档整理，命令和文件名已按 [Quectel-SR](https://github.com/Quectel-SR) 公开源码调整。
-
-- [Linux 音频功能测试指导](https://github.com/quectel-developer/SRG093XW-EVK-DOCS/blob/main/files/Quectel_SRG091X%26SRG093X%E7%B3%BB%E5%88%97_Linux_%E9%9F%B3%E9%A2%91%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95%E6%8C%87%E5%AF%BC.pdf) [PDF]
-
 ---
 
 如需技术支持，请联系您的 Quectel FAE，或发送邮件至 support@quectel.com。
