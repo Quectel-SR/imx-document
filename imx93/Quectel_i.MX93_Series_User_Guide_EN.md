@@ -163,6 +163,10 @@ The manual build does not create the `images` directory, `uuu.exe`, or `uuu.auto
 
 If required files cannot be downloaded during the build, contact a Quectel FAE to obtain them, and place them in the `downloads` directory under the working directory.
 
+<br>
+
+> Wi-Fi/BT, HaLow, and cellular support are not included in the public source tree. If you need these features, please contact your Quectel FAE or email support@quectel.com.
+
 ---
 
 ## 4. Flashing
