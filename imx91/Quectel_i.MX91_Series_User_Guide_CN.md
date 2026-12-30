@@ -164,6 +164,10 @@ source setup-environment build_srg091x
 
 如果编译过程中无法下载所需文件，请联系 Quectel FAE 获取，并将文件放入工作目录下的 `downloads` 目录。
 
+<br>
+
+> 公开源码不包含 Wi-Fi/BT、HaLow 和蜂窝等功能。如需使用这些功能，请联系您的 Quectel FAE，或发送邮件至 support@quectel.com。
+
 ---
 
 ## 4. 烧录
